@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="author" content="Tu Nombre" />
+  <meta name="keywords" content="kebab, restaurante, comida rápida, doner, shawarma" />
+  <title>Kebab Express — Sabores del Mundo</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside id="indice" aria-label="Índice de la página">
+    <h2>Índice</h2>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#menu">Carta</a>
+      <a href="#sobre">Sobre Nosotros</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </aside>
+
+  <header id="top">
+    <div class="logo">Kebab <span class="accent">Express</span></div>
+    <nav id="main-nav">
+      <a href="#inicio" class="nav-link">Inicio</a>
+      <a href="#menu" class="nav-link">Carta</a>
+      <a href="#sobre" class="nav-link">Sobre</a>
+      <a href="#contacto" class="nav-link contact-link">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <h1>Bienvenido a <span class="accent">Kebab Express</span></h1>
+      <p>Sabores auténticos, pan recién hecho y salsas caseras.</p>
+    
+
+    <section id="menu" class="section card">
+      <h2>Carta — Nuestros Kebabs</h2>
+      <p class="lead">Elige tu favorito. Precios indicativos.</p>
+
+      <table class="menu-table" summary="Lista de kebabs con descripción y precio">
+        <thead>
+          <tr>
+            <th>Producto</th>
+            <th>Descripción</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Kebab Clásico</td>
+            <td>Carne de cordero, lechuga, tomate y salsa especial.</td>
+            <td>€6.50</td>
+          </tr>
+          <tr>
+            <td>Kebab Pollo</td>
+            <td>Pollo marinado, cebolla y salsa de yogur.</td>
+            <td>€6.00</td>
+          </tr>
+          <tr>
+            <td>Vegetariano</td>
+            <td>Falafel, hummus, verduras asadas.</td>
+            <td>€5.50</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="sobre" class="section">
+      <h2>Sobre Nosotros</h2>
+      <p>En <strong>Kebab Express</strong> buscamos ingredientes locales y recetas tradicionales para ofrecer un kebab sabroso y rápido.</p>
+      <div class="features">
+        <div class="feature">
+          <h3>Calidad</h3>
+          <p>Ingredientes frescos cada día.</p>
+        </div>
+        <div class="feature">
+          <h3>Rapidez</h3>
+          <p>Tu pedido listo en minutos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section card">
+      <h2>Contacto</h2>
+      <p>Rellena el formulario y te responderemos. (Ejemplo PHP procesará y mostrará confirmación)</p>
+
+      <form action="contacto.php" method="post" class="contact-form" novalidate>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre" />
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" required placeholder="tucorreo@ejemplo.com" />
+
+        <label for="asunto">Asunto</label>
+        <input type="text" id="asunto" name="asunto" required placeholder="Asunto" />
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Tu mensaje..."></textarea>
+
+        <!-- Botón -->
+        <button type="submit" class="btn">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Kebab Express — Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const links = document.querySelectorAll('#main-nav .nav-link');
+    links.forEach(a => {
+      a.addEventListener('click', () => {
+        links.forEach(x => x.classList.remove('active'));
+        a.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

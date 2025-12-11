@@ -1,0 +1,27 @@
+-----------------------------------
+Nombre: Ismael
+Correo: Ismaelmanrique725@gmail.com
+Asunto: dd
+Mensaje:
+dddddddddddddddddddddddd
+Fecha: 04/12/2025 17:54:48
+-----------------------------------
+
+-----------------------------------
+Nombre: Julian
+Correo: jmarin@esgerencia.es
+Asunto: dsf
+Mensaje:
+test
+Fecha: 05/12/2025 03:32:41
+-----------------------------------
+
+-----------------------------------
+Nombre: Julian
+Correo: jmarin@esgerencia.es
+Asunto: dsf
+Mensaje:
+test
+Fecha: 05/12/2025 03:35:43
+-----------------------------------
+
